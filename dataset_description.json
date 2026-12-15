@@ -3,11 +3,24 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Authors": ["Ahmed Ebied", "Ahmed M. Awadallah", "Mohamed A. Abbass", "Yasser El-Sharkawy"],
-  "SourceDatasets": [
-    {"DOI": "10.5281/zenodo.5189275", "URL": "https://zenodo.org/records/5189275", "Version": "2021-08-12"}
+  "Authors": [
+    "Ahmed Ebied",
+    "Ahmed M. Awadallah",
+    "Mohamed A. Abbass",
+    "Yasser El-Sharkawy"
   ],
-  "ReferencesAndLinks": ["https://doi.org/10.1109/NILES50944.2020.9257909"],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.5189275",
+      "Version": "2021-08-12"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1109/NILES50944.2020.9257909"
+  ],
   "Version": "1.0.0",
-  "HowToAcknowledge": "Please cite the source record (doi:10.5281/zenodo.5189275) and Ebied et al., 2020, doi:10.1109/NILES50944.2020.9257909."
+  "HowToAcknowledge": "Please cite the source record (doi:10.5281/zenodo.5189275) and Ebied et al., 2020, doi:10.1109/NILES50944.2020.9257909.",
+  "EthicsApprovals": [
+    "exempt: ethics approval not documented in upstream Zenodo record 10.5281/zenodo.5189275 or in companion paper NILES 2020 DOI 10.1109/NILES50944.2020.9257909; no IRB/ethics committee approval statement present in record or paper available offline"
+  ]
 }

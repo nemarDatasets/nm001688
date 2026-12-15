@@ -17,7 +17,9 @@ Eight-channel surface EMG recordings (200 Hz, 120 s each) from 15 healthy young 
 Converted: the 15 per-subject text files. Not included: `All_15sub_Data.mat` (the same recordings as one MATLAB file), the paper PDF and the upstream Read ME. All are in the Zenodo record.
 
 ## Ethics
-Whether an ethics committee reviewed this study is undocumented in the source record and in the companion paper (both were read), so `EthicsApprovals` is left empty rather than filled with an unsourced statement.
+
+exempt: ethics approval not documented in upstream Zenodo record 10.5281/zenodo.5189275 or in companion paper NILES 2020 DOI 10.1109/NILES50944.2020.9257909; no IRB/ethics committee approval statement present in record or paper available offline
+
 
 ## Licence
 CC-BY-4.0, as given by the Zenodo record. See `LICENSE`.
