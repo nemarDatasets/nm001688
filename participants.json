@@ -1,0 +1,11 @@
+{
+  "participant_id": {
+    "Description": "Subject identifier assigned in this conversion (sub-NN = upstream file subNN.txt)"
+  },
+  "sex": {
+    "Description": "Sex as stated in the source paper (all participants are male)",
+    "Levels": {
+      "M": "male"
+    }
+  }
+}

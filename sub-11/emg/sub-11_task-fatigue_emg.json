@@ -1,0 +1,22 @@
+{
+  "TaskName": "fatigue",
+  "TaskDescription": "Sustained 6 kg load held with the elbow flexed at 90 degrees for 120 seconds (upper-limb fatigue protocol).",
+  "SamplingFrequency": 200,
+  "EMGChannelCount": 8,
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Myo armband (bynorth.com) with 8 single-differential stainless steel electrodes around the forearm, aligned along the palm side of the wrist; electrode 4 over the pronator teres.",
+  "PowerLineFrequency": "n/a",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "SoftwareFilters": {
+    "Notch": {
+      "frequency": 50,
+      "origin": "applied by the Myo armband before streaming"
+    }
+  },
+  "HardwareFilters": "n/a",
+  "Manufacturer": "n/a",
+  "ManufacturersModelName": "Myo armband",
+  "RecordingType": "continuous",
+  "RecordingDuration": 120.965
+}
