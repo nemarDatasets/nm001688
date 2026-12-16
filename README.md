@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001688-blue)](https://doi.org/10.82901/nemar.nm001688)
+
 # Multi-channel Surface EMG Dataset for Fatigue analysis
 
 Eight-channel surface EMG recordings (200 Hz, 120 s each) from 15 healthy young adult males holding a 6 kg load with the elbow flexed at 90 degrees, converted to BIDS (`emg` datatype). Recordings are raw as deposited, with one device-level note: the Myo armband applies a 50 Hz notch filter before streaming (per the source record and paper).
