@@ -18,9 +18,9 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.1109/NILES50944.2020.9257909"
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "HowToAcknowledge": "Please cite the source record (doi:10.5281/zenodo.5189275) and Ebied et al., 2020, doi:10.1109/NILES50944.2020.9257909.",
   "EthicsApprovals": [
-    "exempt: ethics approval not documented in upstream Zenodo record 10.5281/zenodo.5189275 or in companion paper NILES 2020 DOI 10.1109/NILES50944.2020.9257909; no IRB/ethics committee approval statement present in record or paper available offline"
+    "Original ethics approval or exemption status is not documented in the sources reviewed (Zenodo record 10.5281/zenodo.5189275 and companion paper Ebied et al., NILES 2020, 10.1109/NILES50944.2020.9257909)."
   ]
 }

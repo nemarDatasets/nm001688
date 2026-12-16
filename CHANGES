@@ -1,2 +1,5 @@
+1.0.1 2026-12-16
+  - Removed unsupported ethics exemption claim from dataset_description.json and README.md; accurately stated that original ethics approval or exemption status is not documented in the sources reviewed.
+
 1.0.0 2026-12-15
   - Initial BIDS conversion of Zenodo record 10.5281/zenodo.5189275 (published 2021-08-12): the 15 per-subject text files (sub1.txt to sub15.txt) were written as EDF files without changing the sample values.

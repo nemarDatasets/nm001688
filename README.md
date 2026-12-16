@@ -18,7 +18,7 @@ Converted: the 15 per-subject text files. Not included: `All_15sub_Data.mat` (th
 
 ## Ethics
 
-exempt: ethics approval not documented in upstream Zenodo record 10.5281/zenodo.5189275 or in companion paper NILES 2020 DOI 10.1109/NILES50944.2020.9257909; no IRB/ethics committee approval statement present in record or paper available offline
+Original ethics approval or exemption status is not documented in the sources reviewed (upstream Zenodo record https://doi.org/10.5281/zenodo.5189275 and companion paper Ebied et al., NILES 2020, https://doi.org/10.1109/NILES50944.2020.9257909).
 
 
 ## Licence
