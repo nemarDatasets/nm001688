@@ -22,5 +22,6 @@
   "HowToAcknowledge": "Please cite the source record (doi:10.5281/zenodo.5189275) and Ebied et al., 2020, doi:10.1109/NILES50944.2020.9257909.",
   "EthicsApprovals": [
     "Original ethics approval or exemption status is not documented in the sources reviewed (Zenodo record 10.5281/zenodo.5189275 and companion paper Ebied et al., NILES 2020, 10.1109/NILES50944.2020.9257909)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001688"
 }
