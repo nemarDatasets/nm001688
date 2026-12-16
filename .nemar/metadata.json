@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-channel Surface EMG Dataset for Fatigue analysis",
-  "description": "Eight-channel surface EMG recordings from 15 healthy young adult males performing a sustained isometric task, holding a 6 kg load with the elbow flexed at 90 degrees for 120 seconds. Signals were acquired at 200 Hz with a Myo armband worn around the forearm and are intended for muscle fatigue analysis. The data are provided in BIDS format using the emg datatype.",
-  "methods_description": "Eight single-differential stainless-steel electrodes of a Myo armband were placed around the forearm, with electrode 4 over the pronator teres. Each participant held a 6 kg load with the elbow at 90 degrees for 120 s, sampled at 200 Hz. The armband applies a 50 Hz notch filter before streaming. Values are 8-bit signed device-resolution integers with no documented physical unit.",
+  "description": "This dataset contains eight-channel surface electromyography (EMG) recordings from 15 healthy young adult males performing a sustained isometric fatigue task. Participants held a 6 kg load with the elbow flexed at 90 degrees for 120 s while signals were sampled at 200 Hz with a Myo armband. The data are converted to BIDS (emg datatype) from a Zenodo deposit and support muscle fatigue analysis.",
+  "methods_description": "Surface EMG was recorded at 200 Hz for about 120 s per participant using eight single-differential stainless-steel electrodes of a Myo armband placed around the forearm (electrode 4 over the pronator teres). Participants held a 6 kg load with the elbow flexed at 90 degrees. The armband applies a 50 Hz notch filter before streaming. Values are stored as 16-bit integers from 8-bit device resolution.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -81,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9f8167d1167ddd25053560739d8c16f199003b1a02ed4f67ab8fd34a56a6157a"
+  "source_hash": "013a47b4197ffecded04f6207b56a0ed83a91a9565c0e78a24ad33b20e6c1781"
 }
